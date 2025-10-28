@@ -260,8 +260,16 @@
 <img width="368" height="377" alt="Screenshot 2025-10-28 155744" src="https://github.com/user-attachments/assets/3886d6d6-ca5a-4119-bab9-a97755448a74" />
 
   <li>Camfollower and Scrocher Mechanism</li>
+<img width="276" height="252" alt="Screenshot 2025-10-28 160038" src="https://github.com/user-attachments/assets/83d6c0c1-6f1c-4e4e-bfce-78d8624b83d9" />
+
   <li>Spring-piston air gun Mechanism</li>
+<img width="287" height="226" alt="Screenshot 2025-10-28 160119" src="https://github.com/user-attachments/assets/fdc38f63-8ff6-43ef-b8d7-c8bc8a477021" />
+
   <li>Piston shooting mechanism</li>
+<img width="252" height="236" alt="Screenshot 2025-10-28 160154" src="https://github.com/user-attachments/assets/12479c04-24d3-4d2b-8bdf-fca2535a547c" />
+
   <li>Air-powered basketball launcher</li>
+<img width="251" height="264" alt="Screenshot 2025-10-28 160218" src="https://github.com/user-attachments/assets/aaccdddc-6a90-41cb-83d7-58c3f47c82f0" />
+
 </ol>
 
