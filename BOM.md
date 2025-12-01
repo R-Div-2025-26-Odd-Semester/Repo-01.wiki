@@ -50,7 +50,7 @@
       <td>12 V DC, speed 100 rpm as needed for the mechanism, torque 0.5–2 kg·cm, shaft 3–5 mm.</td>
       <td>2</td>
       <td>No fabrication; use as purchased.</td>
-      <td>200</td>
+      <td>200*2</td>
     </tr>
     <tr>
       <td>5</td>
