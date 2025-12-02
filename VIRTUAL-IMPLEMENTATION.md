@@ -74,3 +74,4 @@
     <td colspan="3" align="center"><strong>STOP</strong></td>
   </tr>
 </table>
+<h2>CIRCUIT DIGRAM</h2>
