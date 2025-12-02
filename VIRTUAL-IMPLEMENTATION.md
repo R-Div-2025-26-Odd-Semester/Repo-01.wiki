@@ -75,3 +75,4 @@
   </tr>
 </table>
 <h2>CIRCUIT DIGRAM</h2>
+<img width="862" height="464" alt="Screenshot 2025-10-28 154143" src="https://github.com/user-attachments/assets/73a12a3d-1036-46aa-9be9-8a4ab732314a"/>
