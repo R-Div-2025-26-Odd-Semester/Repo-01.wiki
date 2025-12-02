@@ -162,5 +162,15 @@
       <td>Mount to shaft or axle with hub or screws.</td>
       <td>-</td>
     </tr>
+    <tr>
+        <td>16</td>
+        <td>3D Printer filament</td>
+        <td>all</td>
+        <td> PLA (Polylactic Acid)</td>
+        <td> most popular and easy-to-use filament, ideal for beginners and general use due to its biodegradability and low warping.</td>
+        <td>depend on the requriment</td>
+        <td>---</td>
+        <td>600</td>
+   </tr>
   </tbody>
 </table>
