@@ -5,11 +5,8 @@
 
 <hr>
 
-<h2>1. INTRODUCTION</h2>
 
-<p align="justify">
-In the initial stages of prototype development, external DC adapters were used to power the system for ease of testing and debugging. However, for proper engineering validation, it is necessary to <strong>justify the selection of motors and power supply through systematic calculations</strong>.
-</p>
+
 
 <p align="justify">
 The NBA Basketball Machine prototype consists of multiple subsystems such as movement, ball collection, ball shooting, and angle adjustment. Each subsystem imposes different load conditions and hence requires careful motor and power sizing.
